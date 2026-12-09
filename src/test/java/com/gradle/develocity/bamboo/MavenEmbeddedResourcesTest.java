@@ -29,7 +29,7 @@ public class MavenEmbeddedResourcesTest {
      */
     @ParameterizedTest
     @CsvSource({
-            "DEVELOCITY_EXTENSION, 10282948bc4d2226e3f11375eb735cf7",
+            "DEVELOCITY_EXTENSION, 86b241ca1989bf5538ebfc742c2df8f5",
             "CCUD_EXTENSION, 733ed3c2fa0dca8714188ffb4ca12854"
     })
     void copiesEmbeddedExtension(MavenEmbeddedResources.Resource resource, String expectedChecksum) throws Exception {
