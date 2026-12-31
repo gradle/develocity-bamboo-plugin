@@ -30,7 +30,7 @@ public class MavenEmbeddedResourcesTest {
     @ParameterizedTest
     @CsvSource({
             "DEVELOCITY_EXTENSION, 86b241ca1989bf5538ebfc742c2df8f5",
-            "CCUD_EXTENSION, 733ed3c2fa0dca8714188ffb4ca12854"
+            "CCUD_EXTENSION, 8eced2b1d965c66e91997ec850fe5327"
     })
     void copiesEmbeddedExtension(MavenEmbeddedResources.Resource resource, String expectedChecksum) throws Exception {
         Path tmp = folder.resolve("extensions");
